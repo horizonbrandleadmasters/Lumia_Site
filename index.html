@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Automação de Ofertas</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: radial-gradient(circle at 20% 30%, #1a0033, #000);
+  overflow-x: hidden;
+}
+
+/* FUNDO ANIMADO */
+body::before {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(138,43,226,0.2), transparent 70%);
+  animation: moveBg 10s linear infinite;
+}
+
+@keyframes moveBg {
+  0% { transform: translate(0,0); }
+  50% { transform: translate(-10%, -10%); }
+  100% { transform: translate(0,0); }
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  align-items: center;
+}
+
+nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+nav a:hover {
+  opacity: 1;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 40px;
+}
+
+/* TEXTO */
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.gradient {
+  background: linear-gradient(90deg, #a855f7, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-text p {
+  margin-top: 20px;
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+/* BOTÃO */
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 30px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #a855f7, #60a5fa);
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  box-shadow: 0 0 20px rgba(168,85,247,0.5);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(168,85,247,0.8);
+}
+
+/* MOCKUP */
+.hero-img {
+  max-width: 500px;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* SEÇÃO */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  margin: 20px;
+  border-radius: 15px;
+  display: inline-block;
+  width: 250px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>LUMI</h2>
+  <nav>
+    <a href="#">Soluções</a>
+    <a href="#">Planos</a>
+    <a href="#">FAQ</a>
+  </nav>
+</header>
+
+<section class="hero">
+
+  <div class="hero-text">
+    <h1>
+      <span class="gradient">Automação inteligente</span><br>
+      de ofertas
+    </h1>
+
+    <p>
+      Organize e gerencie suas ofertas com mais eficiência utilizando uma plataforma simples e prática.
+    </p>
+
+    <a href="#" class="btn">Começar</a>
+  </div>
+
+  <img src="https://via.placeholder.com/500x300" class="hero-img">
+
+</section>
+
+<section>
+  <h2>Funcionalidades</h2>
+
+  <div class="card">Organização de ofertas</div>
+  <div class="card">Agendamento</div>
+  <div class="card">Integrações</div>
+</section>
+
+<section>
+  <h2>Transparência</h2>
+  <p>
+    Esta ferramenta não garante resultados financeiros. O desempenho depende da estratégia de cada usuário.
+  </p>
+</section>
+
+<footer>
+  <p>Empresa XYZ LTDA - CNPJ 00.000.000/0001-00</p>
+</footer>
+
+</body>
+</html>
